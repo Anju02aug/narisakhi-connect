@@ -13,6 +13,17 @@ A PIN-code-based public-resource discovery platform designed to help women find 
 ![NariSakhi Connect - Project Showcase](NariSakhi%20Connect_%20Empowering%20Women%20Through%20Technology.png)
 
 
+
+## Project Demonstration Video
+
+Watch the NariSakhi Connect application walkthrough:
+
+[▶ Watch NariSakhi Connect Demo on YouTube](https://youtu.be/eGUe6-VOKwQ)
+
+
+**Live Application:** https://narisakhi-connect.lovable.app/
+
+
 ## Project Overview
 
 Information about public services and support opportunities is often scattered across different departments and websites.
