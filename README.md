@@ -45,16 +45,22 @@ NariSakhi Connect aims to make local resource discovery easier through a simple 
 
 ## Technology Stack
 
-| Component | Technology |
-|---|---|
-| Frontend | React, TypeScript |
-| Styling | Tailwind CSS |
+| Layer | Technology | Purpose |
+|---|---|---|
+| Frontend | React.js, TypeScript | User interface and application logic |
+| Styling | Tailwind CSS | Responsive UI design |
+| Development Platform | Lovable | AI-assisted application development |
+| Backend/API | Supabase REST API (PostgREST) | Fetches local resource data |
+| Database | Supabase PostgreSQL | Stores public resource information |
+| Security | Row Level Security (RLS) | Controls database access |
 | Icons | Lucide React |
-| Routing | TanStack React Router |
-| Database | Supabase PostgreSQL |
-| API | Supabase REST API |
-| Development | Lovable |
-| Version Control | GitHub |
+| Hosting | Lovable Cloud | Application deployment |
+| Version Control | GitHub | Source code management and version history |
+
+### Development Approach
+
+The application was developed using an AI-assisted development workflow. AI tools supported requirements analysis, code generation, troubleshooting and documentation, with human review and testing.
+
 
 ## Application Workflow
 
