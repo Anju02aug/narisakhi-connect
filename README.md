@@ -61,6 +61,35 @@ NariSakhi Connect aims to make local resource discovery easier through a simple 
 
 The application was developed using an AI-assisted development workflow. AI tools supported requirements analysis, code generation, troubleshooting and documentation, with human review and testing.
 
+## Guardrails and Security
+
+NariSakhi Connect follows basic validation, data-access and security practices.
+
+### 1. Input Validation
+- Accepts only six-digit Indian PIN codes.
+- Rejects invalid or incomplete PIN-code inputs.
+- Displays a clear message when no resources are found.
+
+### 2. Database Access Control
+- Uses Supabase Row Level Security (RLS).
+- Public access is intended for resource discovery and read-only retrieval.
+- Public insert, update and delete operations are restricted.
+
+### 3. Data Quality
+- Resource records are checked for essential fields such as PIN code, name and category.
+- Duplicate records should be avoided.
+- Resource information should be verified with the relevant service provider.
+
+### 4. Privacy and Responsible Use
+- The application is designed to help users discover public support resources.
+- Users should verify contact details, timings and eligibility directly with the provider.
+- The application does not guarantee service availability or eligibility.
+
+### 5. Secret Management
+- Private credentials, passwords and API secrets must not be committed to GitHub.
+- Environment variables should be used for sensitive configuration.
+- Public repository files must be reviewed before publication.
+
 
 ## Application Workflow
 
