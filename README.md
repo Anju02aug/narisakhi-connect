@@ -90,6 +90,49 @@ NariSakhi Connect follows basic validation, data-access and security practices.
 - Environment variables should be used for sensitive configuration.
 - Public repository files must be reviewed before publication.
 
+  ## System Architecture
+
+The NariSakhi Connect application follows a simple three-layer architecture connecting the frontend, REST API and database.
+
+```text
+             USER
+               |
+               v
+      LOVABLE-HOSTED FRONTEND
+        React + TypeScript
+               |
+               v
+       PIN CODE VALIDATION
+          (6 Digits)
+               |
+               v
+       SUPABASE REST API
+          (PostgREST)
+               |
+               v
+       SUPABASE POSTGRESQL
+          Resources Table
+               |
+               v
+        RESOURCE RESULTS
+               |
+       -------------------
+       |        |        |
+    Shelter  Legal Aid  Healthcare
+               |
+          Skill Centre
+```
+
+### Architecture Components
+
+- **Frontend:** Accepts PIN-code input and displays resource cards.
+- **Validation:** Checks whether the entered PIN contains six digits.
+- **Backend/API:** Supabase REST API retrieves matching resource records.
+- **Database:** PostgreSQL stores local resource information.
+- **Output:** Displays relevant support and public-resource categories.
+
+**Data Flow:** User Input → PIN Validation → Supabase REST API → PostgreSQL → Resource Results.
+
 
 ## Application Workflow
 
