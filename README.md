@@ -6,7 +6,7 @@ PIN-code-based public resource discovery platform for women
 
 A PIN-code-based public-resource discovery platform designed to help women find local support services, public resources and skill-development opportunities.
 
-🌐 **Live Demo:** [https://narisakhi-connect.lovable.app/](https://https-narisakhi-connect-lovable-app.lovable.app/?utm_source=chatgpt.com)
+🌐 **Live Demo:** https://https-narisakhi-connect-lovable-app.lovable.app/
 
 ## Project Poster
 
