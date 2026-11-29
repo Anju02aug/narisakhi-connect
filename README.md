@@ -57,6 +57,51 @@ NariSakhi Connect aims to make local resource discovery easier through a simple 
 | Hosting | Lovable Cloud | Application deployment |
 | Version Control | GitHub | Source code management and version history |
 
+## API Documentation
+
+NariSakhi Connect uses the Supabase REST API (PostgREST) to retrieve local resource information from the PostgreSQL database.
+
+### API Overview
+
+- **Backend:** Supabase
+- **API type:** REST API
+- **Data format:** JSON
+- **Database table:** `resources`
+- **Operation:** Read-only resource retrieval
+
+### Resource Search Endpoint
+
+```http
+GET https://<YOUR_SUPABASE_PROJECT_ID>.supabase.co/rest/v1/resources?pincode=eq.302017
+```
+
+### Request Parameters
+
+| Parameter | Description |
+|---|---|
+| `pincode` | Six-digit Indian PIN code |
+| `eq` | Exact-match filter |
+
+### Example Request
+
+```http
+GET /rest/v1/resources?pincode=eq.302017
+```
+
+### Expected Response
+
+The API returns matching resource records in JSON format, including available fields such as name, category, address, phone and timings.
+
+### Security
+
+- Database access is controlled through Supabase Row Level Security (RLS).
+- Public access is intended for permitted read-only resource retrieval.
+- Never expose Supabase service-role keys or other secret credentials in public documentation.
+
+### API Testing
+
+API endpoint and response testing evidence can be added using Postman or the Supabase API interface.
+
 ### Development Approach
 
 The application was developed using an AI-assisted development workflow. AI tools supported requirements analysis, code generation, troubleshooting and documentation, with human review and testing.
