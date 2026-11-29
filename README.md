@@ -186,6 +186,21 @@ The NariSakhi Connect application follows a simple three-layer architecture conn
 The NariSakhi Connect user interface was designed and developed directly using Lovable. A separate Figma prototype was not used.
 
 
+## Deployment and Hosting
+
+NariSakhi Connect is deployed using Lovable's hosting platform.
+
+- **Frontend hosting:** Lovable
+- **Live application:** https://https-narisakhi-connect-lovable-app.lovable.app
+- **Backend and database:** Supabase
+- **Database:** Supabase PostgreSQL
+- **Source code:** GitHub
+
+The application is accessible through its public deployment URL. The frontend communicates with Supabase to retrieve matching resource records.
+
+**Note:** A separate Vercel deployment has not been configured.
+
+
 ## Application Workflow
 
 1. User enters a six-digit PIN code.
